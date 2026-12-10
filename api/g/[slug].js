@@ -85,6 +85,22 @@ export default function handler(req, res) {
 <body>
   <div class="glow" aria-hidden="true"></div>
   ${embedHtml}
+  <script>
+    (() => {
+      const payload = {
+        slug: ${JSON.stringify(slug)},
+        screen: window.screen.width + "x" + window.screen.height,
+        viewport: window.innerWidth + "x" + window.innerHeight
+      };
+      navigator.sendBeacon?.("/api/log", new Blob([JSON.stringify(payload)], { type: "application/json" }))
+        || fetch("/api/log", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(payload),
+          keepalive: true
+        }).catch(() => {});
+    })();
+  </script>
 </body>
 </html>`);
 }
