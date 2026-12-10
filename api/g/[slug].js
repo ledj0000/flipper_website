@@ -8,11 +8,6 @@ const EMBEDS = {
     <div class="embed-box">
       <img src="https://i.giphy.com/l378BzHA5FwWFXVSg.webp" alt="Rick and Morty" />
     </div>
-  `,
-  extra: `
-    <div class="embed-box">
-      <img src="https://media1.tenor.com/m/ilZ8QjtxK-UAAAAd/cat-cat-meme.gif" alt="a cat wearing a tie and collar is sitting on the ground" fetchpriority="high" />
-    </div>
   `
 };
 
