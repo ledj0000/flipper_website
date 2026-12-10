@@ -1,13 +1,12 @@
 const EMBEDS = {
   cat: `
     <div class="embed-box">
-      <div class="tenor-gif-embed" data-postid="9968291449138129893" data-share-method="host" data-aspect-ratio="0.995984" data-width="100%"><a href="https://tenor.com/view/cat-cat-meme-cat-with-tie-tie-cute-gif-9968291449138129893">Cat Cat Meme Meme</a>from <a href="https://tenor.com/search/cat-memes">Cat Memes</a></div>
-      <script type="text/javascript" async src="https://tenor.com/embed.js"></script>
+      <img src="https://media1.tenor.com/m/ilZ8QjtxK-UAAAAd/cat-cat-meme.gif" alt="a cat wearing a tie and collar is sitting on the ground" fetchpriority="high" />
     </div>
   `,
   rickmorty: `
     <div class="embed-box">
-      <img class="block h-auto max-w-full" style="aspect-ratio:480/270" src="https://i.giphy.com/l378BzHA5FwWFXVSg.webp" alt="" width="480">
+      <img src="https://i.giphy.com/l378BzHA5FwWFXVSg.webp" alt="Rick and Morty" />
     </div>
   `
 };
